@@ -1,0 +1,5 @@
+.venv
+output
+stories
+.env
+__pycache__
